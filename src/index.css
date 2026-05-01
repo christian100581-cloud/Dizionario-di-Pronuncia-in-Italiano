@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #1B4332; /* Italian Forest Green */
+  --color-brand-secondary: #D90429; /* Italian Rose Red */
+  --color-bg-main: #FDFCF8;
+}
+
+body {
+  @apply bg-[var(--color-bg-main)] text-slate-900 antialiased font-sans;
+}
+
+h1, h2, h3 {
+  @apply font-serif;
+}
