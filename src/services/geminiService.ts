@@ -1,4 +1,4 @@
-3import { GoogleGenAI, Type } from "@google/genai";
+import { GoogleGenAI, Type } from "@google/genai";
 import { WordInfo, VerbInfo } from "../types";
 
 const ai = new GoogleGenAI({ apiKey:import.meta.env.VITE_GEMINI_API_KEY || "" });
